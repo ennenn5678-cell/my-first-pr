@@ -2,9 +2,9 @@
 
 This is my first GitHub project.
 
-## Geting Started
+## Getting Started
 
-Clone this repository and run the following comands:
+Clone this repository and run the following commands:
 
 ```bash
 git clone https://github.com/ennenn5678-cell/my-first-pr.git
@@ -13,9 +13,9 @@ cd my-first-pr
 
 ## Features
 
-- Simple and clean stucture
-- Easy to undrestand
-- Open for contibutions
+- Simple and clean structure
+- Easy to understand
+- Open for contributions
 
 ## License
 
